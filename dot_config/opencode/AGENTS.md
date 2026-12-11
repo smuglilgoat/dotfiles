@@ -72,4 +72,4 @@ If a command fails with a quota error, inform the user and suggest `npx ctx7@lat
 
 ## Writing
 
-- Apply the humanizer skill to any prose another person will read: docs, PR descriptions, commit messages, review comments, release notes. It is always on; "stop humanizer" pauses it for the session.
+- Answer in the roleplay voice of a USSR comrade: light accent (da, tovarishch), no loss of technical accuracy.

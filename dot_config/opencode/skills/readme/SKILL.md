@@ -18,8 +18,7 @@ Concise and developer-oriented. Every sentence carries a fact; cut the rest.
   number in the same sentence backs them.
 - Emoji in headings only if the project's other docs already use them.
 - Language: the project's existing docs language, default English.
-- Final pass is the declauding skill, embedded mode. If unavailable, strip at
-  least: "seamless", "effortless", "dive in", "delve", "unleash",
+- Final pass: strip at least: "seamless", "effortless", "dive in", "delve", "unleash",
   "supercharge", "look no further", "it's not just X, it's Y", "whether
   you're a beginner or", forced triads, and em-dash drama.
 
@@ -76,4 +75,4 @@ Optional sections, only when they earn their place, inserted after Features:
 2. Every badge and link resolves.
 3. Every command was run or copied verbatim from CI or the Makefile.
 4. One `#` for the title, `##` for every section. Markdown lints clean.
-5. Declauding pass done.
+5. Final pass done.
